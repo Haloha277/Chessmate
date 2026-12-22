@@ -107,7 +107,8 @@ public class MainActivity extends android.app.Activity {
         try {
             URL url = new URL(value);
             String host = url.getHost().toLowerCase(Locale.ROOT);
-            return "chess.com".equals(host) || host.endsWith(".chess.com");
+            return "https".equalsIgnoreCase(url.getProtocol())
+                    && ("chess.com".equals(host) || host.endsWith(".chess.com"));
         } catch (Exception ignored) {
             return false;
         }
