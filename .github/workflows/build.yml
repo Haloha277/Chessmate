@@ -32,7 +32,7 @@ jobs:
       - name: Install Gradle 8.9
         run: |
           wget -q https://services.gradle.org/distributions/gradle-8.9-bin.zip -O /tmp/gradle-8.9-bin.zip
-          unzip -q /tmp/gradle-8.7-bin.zip -d /opt
+          unzip -q /tmp/gradle-8.9-bin.zip -d /opt
           echo "/opt/gradle-8.9/bin" >> "$GITHUB_PATH"
 
       - name: Build debug APK
